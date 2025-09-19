@@ -1,0 +1,10 @@
+@model CategoryListViewModel
+
+<h1 class="mb-4">Categories</h1>
+
+<div class="list-group">
+    @foreach (var category in Model.Categories)
+    {
+        @await Html.PartialAsync("_CategoryPartial", category)
+    }
+</div>

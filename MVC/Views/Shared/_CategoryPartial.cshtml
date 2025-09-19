@@ -1,0 +1,14 @@
+@model CategoryViewModel
+
+<div class="list-group-item">
+    @Model.Name
+    @if (Model.SubCategories != null && Model.SubCategories.Any())
+    {
+        <div class="list-group mt-2">
+            @foreach (var subCategory in Model.SubCategories)
+            {
+                @await Html.PartialAsync("_CategoryPartial", subCategory)
+            }
+        </div>
+    }
+</div>
