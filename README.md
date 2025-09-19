@@ -1,0 +1,1 @@
+# hazir_altyapi_proje
